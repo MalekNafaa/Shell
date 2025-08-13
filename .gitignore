@@ -1,0 +1,139 @@
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+*.a
+*.lib
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# CMake build directory
+build/
+
+# CLion specific files
+.idea/
+*.iws
+*.iml
+*.ipr
+.cache/
+
+# Visual Studio Code
+.vscode/
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux specific
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Project specific
+*.user
+*.userprefs
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.sln.docstates
+*.opensdf
+*.sdf
+*.suo
+*.tlog
+*.log
+*.idb
+*.pdb
+*.ilk
+*.exp
+*.manifest
+*.dll
+*.exe
+*.dll.a
+*.exe.manifest
+*.exp
+*.ilk
+*.lib
+*.user
+*.aps
+*.ncb
+*.opendb
+*.db
+*.VC.db
+*.VC.VC.opendb
+
+# Test files
+*.test
+*.gcno
+*.gcda
+*.gcov
+
+# Temporary files
+*.swp
+*~
+*.swo
+*#
+.DS_Store
+*.swo
+*.swp
+*~
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Local project files (various IDEs and editors)
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# Local History for Visual Studio Code
+.history/
+
+# Local NetBeans project files
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
